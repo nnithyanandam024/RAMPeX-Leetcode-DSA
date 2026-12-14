@@ -20,6 +20,7 @@
 
 ### A. Linear Search
 
+- **File:** [searching/LinearSearch.java](searching/LinearSearch.java)
 - **Idea:** Traverse the entire array from start to end, checking each element against the target.
 - **Prerequisite:** Works on both sorted and unsorted arrays.
 - **Time Complexity:** `O(n)` worst/average (e.g., 10K items = up to 10K checks), `O(1)` best
@@ -38,6 +39,7 @@ public static int linearSearch(int[] arr, int target) {
 
 ### B. Binary Search
 
+- **File:** [searching/BinarySearch.java](searching/BinarySearch.java)
 - **Idea:** Divide the search space in half at each step by checking the middle element and eliminating the half where the target cannot exist.
 - **Prerequisite:** The array/search space **must be sorted**.
 - **Loop Conditions:**
@@ -88,6 +90,7 @@ public static int binarySearch(int[] arr, int target) {
 
 ### A. Selection Sort
 
+- **File:** [sorting/SelectionSort.java](sorting/SelectionSort.java)
 - **Idea:** Divide the array into a sorted left part and an unsorted right part. Repeatedly find the minimum element from the unsorted part and swap it into its correct position at index `i`.
 - **Time Complexity:** `O(n^2)`
 - **Space Complexity:** `O(1)`
@@ -120,6 +123,7 @@ public static void selectionSort(int[] arr) {
 
 ### B. Bubble Sort
 
+- **File:** [sorting/BubbleSort.java](sorting/BubbleSort.java)
 - **Idea:** Push the largest unsorted element to the end in each pass by repeatedly comparing and swapping adjacent elements if out of order.
 - **Time Complexity:** `O(n^2)` worst/average, `O(n)` best (if already sorted with early exit)
 - **Space Complexity:** `O(1)`
@@ -151,6 +155,7 @@ public static void bubbleSort(int[] arr) {
 
 ### C. Insertion Sort
 
+- **File:** [sorting/InsertionSort.java](sorting/InsertionSort.java)
 - **Idea:** Pick each element (`curr = arr[i]`) and shift larger elements in the sorted left portion one position to the right until `curr` is placed in its exact sorted order.
 - **Time Complexity:** `O(n^2)` worst/average, `O(n)` best (if already sorted)
 - **Space Complexity:** `O(1)`
@@ -185,10 +190,10 @@ public static void insertionSort(int[] arr) {
 
 ## 3. Quick Complexity Summary
 
-| Algorithm | Time (Best) | Time (Worst) | Space | Prerequisite |
-| :--- | :--- | :--- | :--- | :--- |
-| Linear Search | `O(1)` | `O(n)` | `O(1)` | None |
-| Binary Search | `O(1)` | `O(log n)` | `O(1)` | Sorted Array |
-| Selection Sort | `O(n^2)` | `O(n^2)` | `O(1)` | None |
-| Bubble Sort | `O(n)` | `O(n^2)` | `O(1)` | None |
-| Insertion Sort | `O(n)` | `O(n^2)` | `O(1)` | None |
+| Algorithm | Time (Best) | Time (Worst) | Space | Prerequisite | Java File |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Linear Search | `O(1)` | `O(n)` | `O(1)` | None | [LinearSearch.java](searching/LinearSearch.java) |
+| Binary Search | `O(1)` | `O(log n)` | `O(1)` | Sorted Array | [BinarySearch.java](searching/BinarySearch.java) |
+| Selection Sort | `O(n^2)` | `O(n^2)` | `O(1)` | None | [SelectionSort.java](sorting/SelectionSort.java) |
+| Bubble Sort | `O(n)` | `O(n^2)` | `O(1)` | None | [BubbleSort.java](sorting/BubbleSort.java) |
+| Insertion Sort | `O(n)` | `O(n^2)` | `O(1)` | None | [InsertionSort.java](sorting/InsertionSort.java) |
