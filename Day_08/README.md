@@ -63,7 +63,7 @@ public static int removeDuplicates(int[] arr) {
 
 ### B. Merge Sorted Array (LeetCode 88)
 
-- **File:** [../Day_7/0088-merge-sorted-array/solution.java](../Day_7/0088-merge-sorted-array/solution.java)
+- **File:** [../Day_07/0088-merge-sorted-array/solution.java](../Day_07/0088-merge-sorted-array/solution.java)
 - **Idea:** Merge `nums2` (size `n`) into `nums1` (size `m + n`, with trailing zeros) in-place without overwriting unread elements in `nums1` by comparing from the **back** using three pointers (`i = m - 1`, `j = n - 1`, `k = m + n - 1`).
 - **Prerequisite:** Both input arrays are sorted in ascending order.
 - **Time Complexity:** `O(m + n)`
@@ -109,7 +109,7 @@ public static void merge(int[] nums1, int m, int[] nums2, int n) {
 
 ### C. Opposite Direction: Squares of a Sorted Array (LeetCode 977)
 
-- **File:** [../Day_7/0977-squares-of-a-sorted-array/solution.java](../Day_7/0977-squares-of-a-sorted-array/solution.java)
+- **File:** [../Day_07/0977-squares-of-a-sorted-array/solution.java](../Day_07/0977-squares-of-a-sorted-array/solution.java)
 - **Idea:** Squaring a sorted array with negative numbers creates a "valley" shape where the largest squared values are always at the two extremes (`left` or `right`). Compare `abs(arr[left])` and `abs(arr[right])` (or their squares) and fill the result array from right to left (`n - 1` down to `0`).
 - **Optimization:** Avoids squaring first and sorting (`O(n log n)`), achieving `O(n)`.
 - **Time Complexity:** `O(n)`
@@ -325,8 +325,8 @@ public static int totalFruit(int[] fruits) {
 | Problem / Pattern | Approach | Time Complexity | Space Complexity | Prerequisite | Solution Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | Remove Duplicates (LC 26) | Two Pointers (Same Dir) | `O(n)` | `O(1)` | Sorted Array | — *(in notes above)* |
-| Merge Sorted Array (LC 88) | Two Pointers (Reverse) | `O(m + n)` | `O(1)` | Both Arrays Sorted | [Day 7 Solution](../Day_7/0088-merge-sorted-array/solution.java) |
-| Squares of Sorted Array (LC 977) | Two Pointers (Opposite) | `O(n)` | `O(n)` | Sorted Array | [Day 7 Solution](../Day_7/0977-squares-of-a-sorted-array/solution.java) |
+| Merge Sorted Array (LC 88) | Two Pointers (Reverse) | `O(m + n)` | `O(1)` | Both Arrays Sorted | [Day 7 Solution](../Day_07/0088-merge-sorted-array/solution.java) |
+| Squares of Sorted Array (LC 977) | Two Pointers (Opposite) | `O(n)` | `O(n)` | Sorted Array | [Day 7 Solution](../Day_07/0977-squares-of-a-sorted-array/solution.java) |
 | Container With Most Water (LC 11) | Two Pointers (Opposite) | `O(n)` | `O(1)` | None | [0011-container-with-most-water](0011-container-with-most-water/solution.java) |
 | 3Sum (LC 15) | Sort + Two Pointers | `O(n^2)` | `O(n)` | Array Sorted in-algo | [0015-3sum](0015-3sum/solution.java) |
 | Max Subarray Sum of Size `k` | Fixed Sliding Window | `O(n)` | `O(1)` | Contiguous Subarray | — *(in notes above)* |
